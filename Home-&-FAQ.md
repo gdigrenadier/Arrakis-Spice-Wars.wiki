@@ -15,9 +15,9 @@ Currently, there are 3 extra pieces of downloadable content planned for ASW:
  - [Sarduakar Assault](https://github.com/gdigrenadier/ASW-Sarduakar-Assault)
  - [Music Expansion](https://github.com/gdigrenadier/ASW-Music-Expansion)
 
-(Currently the repositories are privated, this is because these are not finished yet.)
+(The repositories are not accessible yet as the repositories are private due to them not being finished yet.)
 
-The reason behind some content being extra downloadables is due to file sizes. Most of the Rusted Warfare playerbase are mobile players. Typically, phones don't have much storage space and are not the most powerful. Seperating some things into their own bits of downloadable content should hopefully avoid these issues. The Music Expansion is very large in file size, with Fremen Rising and Sarduakar Assault being relatively low in file size.
+The reason behind some content being split into its own files is due to file sizes. Most of the Rusted Warfare player base are mobile players. Typically, phones don't have much storage space and are not the most powerful. Separating some things into their own bits of downloadable content should hopefully avoid these issues. The Music Expansion is very large in file size, with Fremen Rising and Sarduakar Assault being relatively low in file size.
 
 ***
 
