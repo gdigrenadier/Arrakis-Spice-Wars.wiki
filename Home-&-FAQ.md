@@ -21,5 +21,5 @@ The reason behind some content being extra downloadables is due to file sizes. M
 
 ***
 
-# Is there a discord server?
+# Is there a Discord server?
 Yes, you can join using this [link](https://discord.gg/qA4Tms9f87).
