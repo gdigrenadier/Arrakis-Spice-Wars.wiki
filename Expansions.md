@@ -1,5 +1,5 @@
 # ASW: Music Pack
-An expansion for Arrakis: Spice Wars that simply adds music. This was made seperate to avoid massive file sizes, for people who just want the base game and nothing else.
+An expansion for Arrakis: Spice Wars that simply adds music. This was made seperate to avoid long downloads and large file sizes, for people who just want the base game and nothing else.
 
 Track List:
  - Bigfoot
