@@ -20,3 +20,8 @@ Yes, you can join using this [link](https://discord.gg/qA4Tms9f87).
 You have two options:
 1. You can submit a issue using the issues tab above with the appropriate tag and a detailed explanation on the bug/suggestion.
 2. You can send a message with a detailed explanation in the bug-reporting or suggestions channel on the [discord](https://discord.gg/qA4Tms9f87).
+
+***
+
+# Is there a list of credits?
+Yes, you can view it on the discord server in the [credits channel](https://discord.com/channels/1112100313474813964/1259685888711983104).
