@@ -1,8 +1,8 @@
 # Is there any extra content for ASW?
 Currently, there are 3 extra pieces of downloadable content planned for ASW: 
- - [Fremen Rising](https://github.com/gdigrenadier/ASW-Fremen-Rising) - NOT AVALIABLE
- - [Sarduakar Assault](https://github.com/gdigrenadier/ASW-Sarduakar-Assault) - NOT AVALIABLE
- - [Music Expansion](https://github.com/gdigrenadier/ASW-Music-Expansion) - AVALIABLE
+ - [Fremen Rising](https://github.com/gdigrenadier/ASW-Fremen-Rising)
+ - [Sarduakar Assault](https://github.com/gdigrenadier/ASW-Sarduakar-Assault)
+ - [Music Expansion](https://github.com/gdigrenadier/ASW-Music-Expansion)
 
 ***
 
