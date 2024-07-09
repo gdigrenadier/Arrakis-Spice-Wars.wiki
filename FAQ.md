@@ -24,4 +24,4 @@ You have two options:
 ***
 
 # Is there a list of credits?
-Yes, you can view it on the discord server in the [credits channel](https://discord.com/channels/1112100313474813964/1259685888711983104).
+Yes, you can view it on the discord in the [credits channel](https://discord.com/channels/1112100313474813964/1259685888711983104).
