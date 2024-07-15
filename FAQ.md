@@ -20,6 +20,12 @@ You have two options:
 1. You can submit a issue using the issues tab above with the appropriate tag and a detailed explanation on the bug/suggestion.
 2. You can send a message with a detailed explanation in the bug-reporting or suggestions channel on the [discord](https://discord.gg/qA4Tms9f87).
 
+
+***
+
+# Is there available tilesets for map making?
+Yes, you can download them from this [repository](https://github.com/gdigrenadier/ASW-Misc).
+
 ***
 
 # Is there a list of credits?
