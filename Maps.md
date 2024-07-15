@@ -1,4 +1,4 @@
-# Small Canyon
+# Small Canyon (2 Player)
 
 A remake of Small Island.
 
