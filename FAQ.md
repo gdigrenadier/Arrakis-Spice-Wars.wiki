@@ -6,7 +6,7 @@ Currently, there are 2 extra pieces of downloadable content planned for ASW:
 ***
 
 # Why not just have all the content in one package?
-The reason behind some content being split into its different packages is due to file sizes and download times. Most of the Rusted Warfare player base play on mobile and have poor internet. The best solution to this problem without limiting content is by separating some things into their own bits of downloadable content. The music pack is very large on its own, of course due to it feature 3 minute long audio. Fremen Rising and Sarduakar Assault are very small in file size as they only add one faction and a couple of maps.
+The reason behind some content being split into its different packages is due to file sizes and download times. Most of the Rusted Warfare player base play on mobile and have poor internet. The best solution to this problem without limiting content is by separating some things into their own bits of downloadable content.
 
 ***
 
